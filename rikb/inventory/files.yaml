@@ -1,0 +1,15 @@
+revision: c3cbecb03c2047d1833de804dcfbca1789ade61a
+total: 35
+root_landmarks:
+  - README.md
+file_groups:
+  - extension: .png
+    count: 28
+    kind: PNG
+  - extension: .md
+    count: 4
+    kind: Markdown
+  - extension: .sh
+    count: 3
+    kind: shell
+reproduce: git ls-tree -r --name-only <revision>
